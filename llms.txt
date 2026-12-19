@@ -1,0 +1,79 @@
+# CAD Hub
+
+> Jewellery CAD design marketplace offering curated bundles and individual production-ready 3D CAD files (3DM, STL, STEP, OBJ, RA/PDF) for jewellery casting and 3D printing.
+
+CAD Hub connects jewellery manufacturers and designers directly with CAD creators. Buyers can purchase either a complete bundle or individual designs from any bundle, then contact the seller directly via WhatsApp for payment and file delivery. Sellers keep 100% of sales with zero platform commission.
+
+## Catalog Overview
+
+- **Site URL**: https://cadhub.texvo.in/
+- **Total Bundles**: 35
+- **Total Individual Designs**: 1745
+- **Categories**: Bangles, Chains, Earrings, Necklaces, Pendants, Rings
+- **File Formats**: 3DM, STL
+- **Currency**: INR (₹), or "Price on request" when unspecified
+
+## Main Pages
+
+- [Browse All Designs](https://cadhub.texvo.in/): Interactive catalog of all 1745 individual designs and 35 bundles with category, format, and keyword filtering.
+- [Browse Catalog](https://cadhub.texvo.in/browse/): Browse curated jewellery CAD bundles.
+- [Blog](https://cadhub.texvo.in/blog/): Jewellery CAD design trends, casting guides, and curated ring roundups.
+- [FAQ](https://cadhub.texvo.in/faq/): Answers on file formats, buying single designs vs. bundles, casting/3D-printing readiness, licensing, direct WhatsApp delivery, payment methods, refunds, and becoming a seller.
+- [Become a Seller](https://cadhub.texvo.in/seller/): Information for jewellery CAD designers — zero commission, custom pricing, dedicated storefront, and WhatsApp onboarding.
+- [Sitemap](https://cadhub.texvo.in/sitemap.xml): XML sitemap of all public pages and bundle URLs.
+
+## Verified Sellers
+
+- [SKD](https://cadhub.texvo.in/seller/skd/): SKD is a leader in jewellery CAD designing with 25+ Employees in Karol Bagh, New Delhi, India, having served over 2 lakh people across 35 bundles and 1745 designs.
+
+## Blog Articles
+
+- [How to Launch and Scale a Jewellery Brand Without Heavy Inventory Using CAD Hub](https://cadhub.texvo.in/blog/launch-scale-jewellery-brand-without-heavy-inventory/): Launch and scale a jewellery brand without heavy inventory. Use CAD Hub's asset-light model to offer hundreds of ring, bangle, and necklace designs on demand. (By Amit, 2026-12-17)
+- [Why Choose CAD Hub: The Asset-Light Jewellery Business Model](https://cadhub.texvo.in/blog/why-choose-cadhub-asset-light-jewellery/): Run an asset-light jewellery business with CAD Hub. Buy casting-ready 3DM and STL designs to cast yourself, or let us cast and ship finished pieces so you sell with your own commission. (By Amit, 2026-12-17)
+- [Zero Dead Stock: How CAD Hub's Design-First Model Cuts Manufacturing Costs](https://cadhub.texvo.in/blog/zero-dead-stock-design-first-jewellery-manufacturing/): Eliminate dead stock and slash jewellery manufacturing costs with CAD Hub. Buy individual 3DM/STL files to cast on demand, or let us cast and ship to you for your commission. (By Amit, 2026-12-17)
+- [Top 5 Trending Ring Designs of 2026 (Ready-to-Cast CAD Files)](https://cadhub.texvo.in/blog/top-5-trending-ring-designs-of-2026/): Explore the top 5 trending ring CAD designs of 2026 on CAD Hub — floral STL silhouettes, lightweight daily-wear rings, and statement Copal rings ready for casting and 3D printing. (By Amit, 2026-12-10)
+
+## Ordering & Licensing
+
+- **Purchasing**: Add single designs or full bundles to the cart and submit the order directly to the seller via WhatsApp.
+- **Payments & Delivery**: No online payment gateway; buyers pay sellers directly (UPI, bank transfer, WhatsApp Pay, or international methods like Wise/PayPal/wire) and sellers deliver files via email, Google Drive, or WeTransfer.
+- **Licensing**: Purchased CAD files are licensed for the buyer's own physical jewellery production only. Redistribution or resale of the digital CAD files is prohibited.
+- **Support**: https://wa.me/917838570557
+
+## CAD Bundles (35)
+
+- [25 Flower Ring STL](https://cadhub.texvo.in/bundle/25-flower-ring-stl/): 25 designs | Category: Rings | Formats: STL | Bundle: ₹1,500 | Single design: ₹100 | Seller: skd — 25 Flower Ring STL: 25 rings CAD designs in STL format by skd for ₹1,500. Ready for 3D printing and lost-wax casting.
+- [32 Turkish Ring](https://cadhub.texvo.in/bundle/32-turkish-ring/): 32 designs | Category: Rings | Formats: Listed on page | Bundle: ₹10,220 | Single design: ₹100 | Seller: skd — 32 Turkish Ring: 32 rings CAD designs by skd for ₹10,220. Ready for 3D printing and lost-wax casting.
+- [40 Paper Casting Tops 3DM STL](https://cadhub.texvo.in/bundle/40-paper-casting-tops-3dm-stl/): 40 designs | Category: Earrings | Formats: 3DM, STL | Bundle: ₹2,400 | Single design: ₹100 | Seller: skd — 40 Paper Casting Tops 3DM STL: 40 earrings CAD designs in 3DM, STL format by skd for ₹2,400. Ready for 3D printing and lost-wax casting.
+- [50 Flower Ring STL](https://cadhub.texvo.in/bundle/50-flower-ring-stl/): 32 designs | Category: Rings | Formats: STL | Bundle: ₹1,920 | Single design: ₹100 | Seller: skd — 50 Flower Ring STL: 32 rings CAD designs in STL format by skd for ₹1,920. Ready for 3D printing and lost-wax casting.
+- [59 Turkish Necklace](https://cadhub.texvo.in/bundle/59-turkish-necklace/): 59 designs | Category: Necklaces | Formats: Listed on page | Bundle: ₹3,540 | Single design: ₹100 | Seller: skd — 59 Turkish Necklace: 59 necklaces CAD designs by skd for ₹3,540. Ready for 3D printing and lost-wax casting.
+- [100 3DM STL Paper Casting Ring](https://cadhub.texvo.in/bundle/100-3dm-stl-paper-casting-ring/): 100 designs | Category: Rings | Formats: 3DM, STL | Bundle: ₹6,000 | Single design: ₹100 | Seller: skd — 100 3DM STL Paper Casting Ring: 100 rings CAD designs in 3DM, STL format by skd for ₹6,000. Ready for 3D printing and lost-wax casting.
+- [100 Rings Light Waight](https://cadhub.texvo.in/bundle/100-rings-light-waight/): 100 designs | Category: Rings | Formats: Listed on page | Bundle: ₹6,000 | Single design: ₹100 | Seller: skd — 100 Rings Light Waight: 100 rings CAD designs by skd for ₹6,000. Ready for 3D printing and lost-wax casting.
+- [180 Cuban Bracelet Chain](https://cadhub.texvo.in/bundle/180-cuban-bracelet-chain/): 29 designs | Category: Chains | Formats: Listed on page | Bundle: ₹1,740 | Single design: ₹100 | Seller: skd — 180 Cuban Bracelet Chain: 29 chains CAD designs by skd for ₹1,740. Ready for 3D printing and lost-wax casting.
+- [Bracele 25](https://cadhub.texvo.in/bundle/bracele-25/): 25 designs | Category: Uncategorized | Formats: Listed on page | Bundle: ₹1,500 | Single design: ₹100 | Seller: skd — Bracele 25: 25 chains & bracelets CAD designs by skd for ₹1,500. Ready for 3D printing and lost-wax casting.
+- [Bs PDF 01](https://cadhub.texvo.in/bundle/bs-pdf-01/): 50 designs | Category: Uncategorized | Formats: Listed on page | Bundle: ₹3,000 | Single design: ₹100 | Seller: skd — Bs PDF 01: 50 jewellery cad CAD designs by skd for ₹3,000. Ready for 3D printing and lost-wax casting.
+- [Chain 100 3DM Copy](https://cadhub.texvo.in/bundle/chain-100-3dm-copy/): 103 designs | Category: Chains | Formats: 3DM | Bundle: ₹6,180 | Single design: ₹100 | Seller: skd — Chain 100 3DM Copy: 103 chains CAD designs in 3DM format by skd for ₹6,180. Ready for 3D printing and lost-wax casting.
+- [Copal Ring](https://cadhub.texvo.in/bundle/copal-ring/): 100 designs | Category: Rings | Formats: Listed on page | Bundle: ₹6,000 | Single design: ₹100 | Seller: skd — Copal Ring: 100 rings CAD designs by skd for ₹6,000. Ready for 3D printing and lost-wax casting.
+- [F Cp L 5](https://cadhub.texvo.in/bundle/f-cp-l-5/): 18 designs | Category: Uncategorized | Formats: Listed on page | Bundle: ₹1,080 | Single design: ₹100 | Seller: skd — F Cp L 5: 18 jewellery cad CAD designs by skd for ₹1,080. Ready for 3D printing and lost-wax casting.
+- [Flower Ring 12](https://cadhub.texvo.in/bundle/flower-ring-12/): 12 designs | Category: Rings | Formats: Listed on page | Bundle: ₹720 | Single design: ₹100 | Seller: skd — Flower Ring 12: 12 rings CAD designs by skd for ₹720. Ready for 3D printing and lost-wax casting.
+- [Lbr L 6 STL](https://cadhub.texvo.in/bundle/lbr-l-6-stl/): 25 designs | Category: Uncategorized | Formats: STL | Bundle: ₹1,500 | Single design: ₹100 | Seller: skd — Lbr L 6 STL: 25 jewellery cad CAD designs in STL format by skd for ₹1,500. Ready for 3D printing and lost-wax casting.
+- [Lot 90 Ring 180 STL](https://cadhub.texvo.in/bundle/lot-90-ring-180-stl/): 20 designs | Category: Rings | Formats: STL | Bundle: ₹1,200 | Single design: ₹100 | Seller: skd — Lot 90 Ring 180 STL: 20 rings CAD designs in STL format by skd for ₹1,200. Ready for 3D printing and lost-wax casting.
+- [Lpr Plain 41](https://cadhub.texvo.in/bundle/lpr-plain-41/): 41 designs | Category: Uncategorized | Formats: Listed on page | Bundle: ₹2,460 | Single design: ₹100 | Seller: skd — Lpr Plain 41: 41 jewellery cad CAD designs by skd for ₹2,460. Ready for 3D printing and lost-wax casting.
+- [Mr Jhumki 80 Pis](https://cadhub.texvo.in/bundle/mr-jhumki-80-pis/): 80 designs | Category: Uncategorized | Formats: Listed on page | Bundle: ₹4,800 | Single design: ₹100 | Seller: skd — Mr Jhumki 80 Pis: 80 earrings CAD designs by skd for ₹4,800. Ready for 3D printing and lost-wax casting.
+- [Nekless 26](https://cadhub.texvo.in/bundle/nekless-26/): 26 designs | Category: Uncategorized | Formats: Listed on page | Bundle: ₹1,560 | Single design: ₹100 | Seller: skd — Nekless 26: 26 necklaces CAD designs by skd for ₹1,560. Ready for 3D printing and lost-wax casting.
+- [New 42 Ring Turkish Ra](https://cadhub.texvo.in/bundle/new-42-ring-turkish-ra/): 42 designs | Category: Rings | Formats: Listed on page | Bundle: ₹2,520 | Single design: ₹100 | Seller: skd — New 42 Ring Turkish Ra: 42 rings CAD designs by skd for ₹2,520. Ready for 3D printing and lost-wax casting.
+- [Nk Set 9](https://cadhub.texvo.in/bundle/nk-set-9/): 2 designs | Category: Uncategorized | Formats: Listed on page | Bundle: ₹120 | Single design: ₹100 | Seller: skd — Nk Set 9: 2 jewellery cad CAD designs by skd for ₹120. Ready for 3D printing and lost-wax casting.
+- [Paper Cast Ring Gents Cad File](https://cadhub.texvo.in/bundle/paper-cast-ring-gents-cad-file/): 54 designs | Category: Rings | Formats: Listed on page | Bundle: ₹3,240 | Single design: ₹100 | Seller: skd — Paper Cast Ring Gents Cad File: 54 rings CAD designs by skd for ₹3,240. Ready for 3D printing and lost-wax casting.
+- [Pendant Earing 20](https://cadhub.texvo.in/bundle/pendant-earing-20/): 20 designs | Category: Pendants | Formats: Listed on page | Bundle: ₹1,200 | Single design: ₹100 | Seller: skd — Pendant Earing 20: 20 pendants CAD designs by skd for ₹1,200. Ready for 3D printing and lost-wax casting.
+- [Pendent Fa Collection 55](https://cadhub.texvo.in/bundle/pendent-fa-collection-55/): 50 designs | Category: Uncategorized | Formats: Listed on page | Bundle: ₹3,000 | Single design: ₹100 | Seller: skd — Pendent Fa Collection 55: 50 pendants CAD designs by skd for ₹3,000. Ready for 3D printing and lost-wax casting.
+- [Ps Set 1044 3DM STL](https://cadhub.texvo.in/bundle/ps-set-1044-3dm-stl/): 100 designs | Category: Uncategorized | Formats: Listed on page | Bundle: ₹6,000 | Single design: ₹100 | Seller: skd — Ps Set 1044 3DM STL: 100 jewellery cad CAD designs by skd for ₹6,000. Ready for 3D printing and lost-wax casting.
+- [Rakhi](https://cadhub.texvo.in/bundle/rakhi/): 100 designs | Category: Uncategorized | Formats: Listed on page | Bundle: ₹6,000 | Single design: ₹100 | Seller: skd — Rakhi: 100 jewellery cad CAD designs by skd for ₹6,000. Ready for 3D printing and lost-wax casting.
+- [Ring 46](https://cadhub.texvo.in/bundle/ring-46/): 46 designs | Category: Rings | Formats: Listed on page | Bundle: ₹2,760 | Single design: ₹100 | Seller: skd — Ring 46: 46 rings CAD designs by skd for ₹2,760. Ready for 3D printing and lost-wax casting.
+- [Rosegold 500 Rings](https://cadhub.texvo.in/bundle/rosegold-500-rings/): 11 designs | Category: Rings | Formats: Listed on page | Bundle: ₹660 | Single design: ₹100 | Seller: skd — Rosegold 500 Rings: 11 rings CAD designs by skd for ₹660. Ready for 3D printing and lost-wax casting.
+- [S I Lr 516 565](https://cadhub.texvo.in/bundle/s-i-lr-516-565/): 50 designs | Category: Uncategorized | Formats: Listed on page | Bundle: ₹3,000 | Single design: ₹100 | Seller: skd — S I Lr 516 565: 50 jewellery cad CAD designs by skd for ₹3,000. Ready for 3D printing and lost-wax casting.
+- [Simple Earrings](https://cadhub.texvo.in/bundle/simple-earrings/): 46 designs | Category: Uncategorized | Formats: Listed on page | Bundle: ₹2,760 | Single design: ₹100 | Seller: skd — Simple Earrings: 46 rings CAD designs by skd for ₹2,760. Ready for 3D printing and lost-wax casting.
+- [Turkey Bangle Kada 2](https://cadhub.texvo.in/bundle/turkey-bangle-kada-2/): 78 designs | Category: Bangles | Formats: Listed on page | Bundle: ₹4,680 | Single design: ₹100 | Seller: skd — Turkey Bangle Kada 2: 78 bangles CAD designs by skd for ₹4,680. Ready for 3D printing and lost-wax casting.
+- [Turkey Bangle Kada 4](https://cadhub.texvo.in/bundle/turkey-bangle-kada-4/): 67 designs | Category: Bangles | Formats: Listed on page | Bundle: ₹4,020 | Single design: ₹100 | Seller: skd — Turkey Bangle Kada 4: 67 bangles CAD designs by skd for ₹4,020. Ready for 3D printing and lost-wax casting.
+- [Turkey Design Rings 3](https://cadhub.texvo.in/bundle/turkey-design-rings-3/): 36 designs | Category: Rings | Formats: Listed on page | Bundle: ₹2,160 | Single design: ₹100 | Seller: skd — Turkey Design Rings 3: 36 rings CAD designs by skd for ₹2,160. Ready for 3D printing and lost-wax casting.
+- [Turkey Design Rings 6](https://cadhub.texvo.in/bundle/turkey-design-rings-6/): 49 designs | Category: Rings | Formats: Listed on page | Bundle: ₹2,940 | Single design: ₹100 | Seller: skd — Turkey Design Rings 6: 49 rings CAD designs by skd for ₹2,940. Ready for 3D printing and lost-wax casting.
+- [Yeni Klasor 81 STL](https://cadhub.texvo.in/bundle/yeni-klasor-81-stl/): 77 designs | Category: Uncategorized | Formats: STL | Bundle: ₹4,620 | Single design: ₹100 | Seller: skd — Yeni Klasor 81 STL: 77 jewellery cad CAD designs in STL format by skd for ₹4,620. Ready for 3D printing and lost-wax casting.
